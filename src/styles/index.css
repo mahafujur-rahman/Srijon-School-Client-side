@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #17364b;
+  background: #fffefa;
+  font-family: 'DM Sans', 'Noto Sans Bengali', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+[lang='bn'] { letter-spacing: normal; line-height: 1.6; }
+html[lang='bn'] [class*='tracking-'] { letter-spacing: normal; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { color: #102b3d; background: #f4c95d; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
